@@ -284,9 +284,21 @@ td .u{color:var(--ink);white-space:nowrap}
       <span class="card-ic">✂️</span>
       <h2 class="card-title">剪辑</h2>
     </div>
-    <a class="item" href="https://m.bilibili.com/video/BV1z24h6xE7f" target="_blank" rel="noopener">
-      <div class="item-t">【纯稚｜小半】“不应该 太心软 不大胆”<span class="tag">B站</span><span class="go">打开 ↗</span></div>
-    </a>
+    <button class="fold-btn" id="foldBili" type="button" aria-expanded="false" onclick="toggleFold('foldBili')">
+      <span class="fold-t">📺 B站</span>
+      <span class="fold-arrow">▸</span>
+    </button>
+    <div class="fold-body" id="foldBiliBody">
+      <a class="item" href="https://m.bilibili.com/video/BV1z24h6xE7f" target="_blank" rel="noopener">
+        <div class="item-t">【纯稚｜小半】“不应该 太心软 不大胆”<span class="tag">B站</span><span class="go">打开 ↗</span></div>
+      </a>
+      <a class="item" href="https://bili2233.cn/CA7IJvZ" target="_blank" rel="noopener">
+        <div class="item-t">【纯稚｜白小纯×青稚】双星 · BINARY STARS<span class="tag">B站</span><span class="go">打开 ↗</span></div>
+      </a>
+      <a class="item" href="https://bili2233.cn/oiBao2c" target="_blank" rel="noopener">
+        <div class="item-t">“我既想打败你，也想找回那个骄傲的和我并肩同辉的你。”【纯稚•野心】<span class="tag">B站</span><span class="go">打开 ↗</span></div>
+      </a>
+    </div>
     <button class="fold-btn" id="foldDy" type="button" aria-expanded="false" onclick="toggleFold('foldDy')">
       <span class="fold-t">🎵 抖音剪辑</span>
       <span class="fold-arrow">▸</span>
