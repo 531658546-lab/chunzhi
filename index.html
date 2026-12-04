@@ -345,12 +345,22 @@ td .u{color:var(--ink);white-space:nowrap}
       <button class="tc-btn" id="tcBtn" type="button">💬 通竞字</button>
       <button class="tc-btn" id="calBtn" type="button">📅 月历</button>
     </div>
-    <a class="item" href="https://pan.quark.cn/s/b761d2819a42" target="_blank" rel="noopener">
-      <div class="item-t">纯稚cut<span class="tag">夸克网盘</span><span class="go">打开 ↗</span></div>
-      <div class="item-d">正片纯享合集</div>
-    </a>
-    <a class="item" href="https://www.douban.com/doubanapp/dispatch?uri=%2Fgroup%2Ftopic%2F506116109%3F_spm_id%3DMjQ1MDI0Mjcw&amp;_i=96206702827b7fc&amp;dt_dapp=1" target="_blank" rel="noopener">
-      <div class="item-t">cut出处指引，请多多支持原帖<span class="tag">豆瓣</span><span class="go">打开 ↗</span></div>
+    <button class="fold-btn" id="foldPure" type="button" aria-expanded="false" onclick="toggleFold('foldPure')">
+      <span class="fold-t">纯享版</span>
+      <span class="fold-sub">正片纯享</span>
+      <span class="fold-arrow">▸</span>
+    </button>
+    <div class="fold-body" id="foldPureBody">
+      <a class="item" href="https://pan.quark.cn/s/b761d2819a42" target="_blank" rel="noopener">
+        <div class="item-t">夸克网盘<span class="go">打开 ↗</span></div>
+      </a>
+      <a class="item" href="https://www.douban.com/doubanapp/dispatch?uri=%2Fgroup%2Ftopic%2F506116109%3F_spm_id%3DMjQ1MDI0Mjcw&amp;_i=96206702827b7fc&amp;dt_dapp=1" target="_blank" rel="noopener">
+        <div class="item-t">cut出处指引，请多多支持原帖<span class="tag">豆瓣</span><span class="go">打开 ↗</span></div>
+      </a>
+    </div>
+    <a class="item" href="https://purezhi.com" target="_blank" rel="noopener">
+      <div class="item-t">春知网 · 学术交流平台<span class="go">打开 ↗</span></div>
+      <div class="item-d">粉丝自建资料库，与春知网非合作关系</div>
     </a>
     <button class="fold-btn" id="foldTimeline" type="button" aria-expanded="false" onclick="toggleFold('foldTimeline')">
       <span class="fold-t">起居注</span>
